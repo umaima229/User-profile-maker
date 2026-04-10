@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-container">
+            <h2>Create Your Profile</h2>
+            
+            <form id="profile-form">
+                <div class="input-field">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="input-field">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="input-field">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" placeholder="Enter your age" required>
+                </div>
+                <div class="input-field">
+                    <label for="profile-picture">Profile Picture</label>
+                    <input type="file" id="profile-picture" accept="image/*" required>
+                </div>
+                <button type="submit" class="button">Generate Profile</button>
+            </form>
+
+            <div class="profile-display" id="profile-display" style="display: none;">
+                <h3>Your Profile</h3>
+                <img id="profile-img" src="" alt="Profile Picture">
+                <p id="profile-name"></p>
+                <p id="profile-email"></p>
+                <p id="profile-age"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
